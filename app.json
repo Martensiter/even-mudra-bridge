@@ -1,0 +1,14 @@
+{
+  "package_id": "com.tarosan.mudrabridge",
+  "edition": "202601",
+  "name": "Mudra Bridge",
+  "version": "0.2.0",
+  "min_app_version": "2.0.0",
+  "min_sdk_version": "0.0.9",
+  "entrypoint": "index.html",
+  "permissions": [],
+  "supported_languages": [
+    "en",
+    "ja"
+  ]
+}
