@@ -50,18 +50,12 @@ h1 { margin: 0; font-size: 22px; }
 .readout code { color: var(--accent); }
 
 .capture {
-  width: 100%;
-  padding: 14px;
-  font-size: 16px;
-  background: #1a1a22;
-  color: var(--fg);
-  border: 2px dashed var(--accent);
-  border-radius: 8px;
-  font-family: ui-monospace, Consolas, monospace;
-}
-.capture:focus {
-  outline: 2px solid var(--accent);
-  background: #221a2c;
+  position: fixed;
+  top: -9999px;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
 }
 
 .legend {

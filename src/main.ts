@@ -36,7 +36,7 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
       <div>Action: <code id="last-action">—</code></div>
       <div>Count: <code id="count">0</code></div>
     </div>
-    <input id="capture" class="capture" aria-label="key capture" placeholder="ここにフォーカス (タップして) → Mudraでキー送信" autocomplete="off" autocapitalize="off" spellcheck="false" />
+    <input id="capture" class="capture" aria-label="key capture" autocomplete="off" autocapitalize="off" spellcheck="false" inputmode="none" />
     <div class="legend">
       <div class="legend-title">マッピング (Mudra Gesture Mapper 側で設定):</div>
       <ul>
