@@ -1,0 +1,23 @@
+name: CI
+on:
+  push:
+    branches-ignore: ['wip/checkpoint/**']
+  pull_request:
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+  notify-failure:
+    needs: ci
+    if: failure()
+    uses: ./.github/workflows/notify-slack-reusable.yml
+    with:
+      custom_text: ":x: CI failed on `${{ github.ref_name }}` — ${{ github.repository }}"
+    secrets: inherit
