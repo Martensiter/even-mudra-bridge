@@ -10,7 +10,7 @@
     "sim": "node node_modules/@evenrealities/evenhub-simulator/bin/index.js http://localhost:5173"
   },
   "devDependencies": {
-    "@evenrealities/evenhub-simulator": "^0.7.3",
+    "@evenrealities/evenhub-simulator": "^0.8.0",
     "typescript": "~6.0.2",
     "vite": "^8.0.12"
   },
